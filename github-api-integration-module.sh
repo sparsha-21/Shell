@@ -3,7 +3,7 @@
 # Author: Abhishek
 # Version: v1
 #
-#
+#updated
 #
 # This script will help users to communicate and retrieve information from GitHub
 # Usage:
